@@ -1,10 +1,94 @@
 {
-  "updated": "2026-11-22",
-  "followers": 71,
+  "updated": "2026-11-29",
+  "followers": 69,
   "note": "score = average likes + 3 x average comments. Series with fewer than 3 posts are too new to judge.",
   "series": [
     {
+      "series": "ROAST",
+      "posts": 3,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "LINER NOTES",
+      "posts": 1,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DEADPAN",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "EPISODE STUDY",
+      "posts": 1,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
       "series": "HOT TAKE",
+      "posts": 3,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ONE-LINER",
+      "posts": 6,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SCENE STUDY",
+      "posts": 1,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "WHAT IF",
+      "posts": 2,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ONE FRAME",
+      "posts": 2,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "MOOD",
+      "posts": 2,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DID YOU NOTICE",
+      "posts": 3,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "RANDOM THOUGHT",
+      "posts": 3,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SHELF NOTES",
       "posts": 2,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -18,64 +102,8 @@
       "score": 0
     },
     {
-      "series": "ROAST",
-      "posts": 2,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "RANDOM THOUGHT",
-      "posts": 2,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "DEADPAN",
-      "posts": 3,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "ONE-LINER",
-      "posts": 2,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "SCENE STUDY",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "MOOD",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "DID YOU NOTICE",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "LINER NOTES",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
       "series": "LOOK CLOSER",
-      "posts": 1,
+      "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -234,6 +262,195 @@
       "likes": 0,
       "comments": 0,
       "link": "https://www.instagram.com/p/DgBSll8koX7/"
+    },
+    {
+      "id": "the-pillow-book",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-11-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgCUqEaGrVc/"
+    },
+    {
+      "id": "la-grande-jatte",
+      "series": "LOOK CLOSER",
+      "format": "carousel",
+      "date": "2026-11-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgDpcNZDQSF/"
+    },
+    {
+      "id": "deadpan-parrot",
+      "series": "DEADPAN",
+      "format": "carousel",
+      "date": "2026-11-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgD6NnkmiGx/"
+    },
+    {
+      "id": "thought-wall-e",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-11-23",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgFAJMcnHNe/"
+    },
+    {
+      "id": "mood-taxi-driver",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-11-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgGs3aDmrgT/"
+    },
+    {
+      "id": "deadpan-grandfather",
+      "series": "DEADPAN",
+      "format": "carousel",
+      "date": "2026-11-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgG_bmyIZJV/"
+    },
+    {
+      "id": "notice-breaking-bad",
+      "series": "DID YOU NOTICE",
+      "format": "carousel",
+      "date": "2026-11-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgHyHo5DXcS/"
+    },
+    {
+      "id": "great-wave",
+      "series": "LOOK CLOSER",
+      "format": "carousel",
+      "date": "2026-11-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgJFeJgCZXF/"
+    },
+    {
+      "id": "rodney-dangerfield-2",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-11-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgJXGJqFxAw/"
+    },
+    {
+      "id": "notice-the-godfather",
+      "series": "DID YOU NOTICE",
+      "format": "carousel",
+      "date": "2026-11-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgKPjURjnfM/"
+    },
+    {
+      "id": "whatif-before-sunset",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-11-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgLmnjjjuTN/"
+    },
+    {
+      "id": "groucho-marx-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-11-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgL46Rfl8H9/"
+    },
+    {
+      "id": "frame-moonlight",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-11-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgMx439DTI9/"
+    },
+    {
+      "id": "summer-book",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-11-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgOKF1tmsa_/"
+    },
+    {
+      "id": "joan-rivers-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-11-27",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgOdudYjhCy/"
+    },
+    {
+      "id": "series-the-bear-review",
+      "series": "EPISODE STUDY",
+      "format": "carousel",
+      "date": "2026-11-27",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgPYGcIDga6/"
+    },
+    {
+      "id": "whatif-home-alone",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-11-27",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgQsigVjSHd/"
+    },
+    {
+      "id": "roast-james-bond",
+      "series": "ROAST",
+      "format": "carousel",
+      "date": "2026-11-28",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgQ_eWIFa_Y/"
+    },
+    {
+      "id": "frame-her",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-11-28",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgR3k3PgMqB/"
+    },
+    {
+      "id": "take-before-money",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-11-28",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgTKDOtmv3g/"
+    },
+    {
+      "id": "rodney-dangerfield-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-11-28",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgTYJvLjb2Y/"
     }
   ]
 }
