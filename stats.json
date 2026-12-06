@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "followers": 69,
   "note": "score = average likes + 3 x average comments. Series with fewer than 3 posts are too new to judge.",
   "series": [
     {
-      "series": "ROAST",
-      "posts": 3,
+      "series": "ONE FRAME",
+      "posts": 2,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "LINER NOTES",
-      "posts": 1,
+      "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -25,64 +25,50 @@
       "score": 0
     },
     {
-      "series": "EPISODE STUDY",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "HOT TAKE",
+      "series": "WHAT IF",
       "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "ONE-LINER",
-      "posts": 6,
+      "series": "SHORT STORY",
+      "posts": 4,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "SCENE STUDY",
-      "posts": 1,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "WHAT IF",
-      "posts": 2,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "ONE FRAME",
-      "posts": 2,
+      "series": "LOOK CLOSER",
+      "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "MOOD",
-      "posts": 2,
+      "posts": 4,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "DID YOU NOTICE",
-      "posts": 3,
+      "posts": 5,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "RANDOM THOUGHT",
-      "posts": 3,
+      "posts": 4,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SCENE STUDY",
+      "posts": 2,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -95,15 +81,29 @@
       "score": 0
     },
     {
-      "series": "SHORT STORY",
-      "posts": 1,
+      "series": "EPISODE STUDY",
+      "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "LOOK CLOSER",
-      "posts": 3,
+      "series": "HOT TAKE",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ROAST",
+      "posts": 4,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ONE-LINER",
+      "posts": 7,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -451,6 +451,168 @@
       "likes": 0,
       "comments": 0,
       "link": "https://www.instagram.com/p/DgTYJvLjb2Y/"
+    },
+    {
+      "id": "songs-adrianne-lenker",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-11-29",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgUbHNTEtG0/"
+    },
+    {
+      "id": "thought-jaws-shark",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-11-29",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgVxlfKkq23/"
+    },
+    {
+      "id": "mood-amelie",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-11-29",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgV_n2BHy3e/"
+    },
+    {
+      "id": "notice-get-out",
+      "series": "DID YOU NOTICE",
+      "format": "carousel",
+      "date": "2026-11-30",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgXHbsADfyq/"
+    },
+    {
+      "id": "jack-handey-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-01",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgZDHZpoFLU/"
+    },
+    {
+      "id": "mood-argument",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-01",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgZfTESiRT3/"
+    },
+    {
+      "id": "take-shuffle",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-01",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgaf7C3jAcu/"
+    },
+    {
+      "id": "yi-yi",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-02",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgces6SDQ2o/"
+    },
+    {
+      "id": "roast-batman",
+      "series": "ROAST",
+      "format": "carousel",
+      "date": "2026-12-02",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgcyQeOEXtg/"
+    },
+    {
+      "id": "world-of-echo",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-12-02",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgdpoX7D13G/"
+    },
+    {
+      "id": "take-rewatch",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-03",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgffXBeDW8S/"
+    },
+    {
+      "id": "story-wrong-number",
+      "series": "SHORT STORY",
+      "format": "carousel",
+      "date": "2026-12-03",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgf1jrpo5B_/"
+    },
+    {
+      "id": "series-fleabag-priest",
+      "series": "EPISODE STUDY",
+      "format": "carousel",
+      "date": "2026-12-04",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dggk_NHmOy9/"
+    },
+    {
+      "id": "notice-the-shining",
+      "series": "DID YOU NOTICE",
+      "format": "carousel",
+      "date": "2026-12-04",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgirAqYml_Z/"
+    },
+    {
+      "id": "story-the-audition",
+      "series": "SHORT STORY",
+      "format": "carousel",
+      "date": "2026-12-05",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgi9T-zmpLg/"
+    },
+    {
+      "id": "whatif-whiplash",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-05",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgj5487GgL8/"
+    },
+    {
+      "id": "series-bojack-free-churro",
+      "series": "EPISODE STUDY",
+      "format": "carousel",
+      "date": "2026-12-05",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DglOW5DCcEM/"
+    },
+    {
+      "id": "story-the-lift",
+      "series": "SHORT STORY",
+      "format": "carousel",
+      "date": "2026-12-05",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgldZcyGgv-/"
     }
   ]
 }
