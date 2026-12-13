@@ -1,38 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "followers": 69,
   "note": "score = average likes + 3 x average comments. Series with fewer than 3 posts are too new to judge.",
   "series": [
     {
-      "series": "ONE FRAME",
-      "posts": 2,
+      "series": "SHORT STORY",
+      "posts": 4,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "LINER NOTES",
-      "posts": 3,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "DEADPAN",
-      "posts": 5,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "WHAT IF",
-      "posts": 3,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "SHORT STORY",
       "posts": 4,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -46,27 +25,6 @@
       "score": 0
     },
     {
-      "series": "MOOD",
-      "posts": 4,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "DID YOU NOTICE",
-      "posts": 5,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "RANDOM THOUGHT",
-      "posts": 4,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
       "series": "SCENE STUDY",
       "posts": 2,
       "avg_likes": 0,
@@ -74,7 +32,7 @@
       "score": 0
     },
     {
-      "series": "SHELF NOTES",
+      "series": "ONE FRAME",
       "posts": 2,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -82,28 +40,70 @@
     },
     {
       "series": "EPISODE STUDY",
-      "posts": 3,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "HOT TAKE",
       "posts": 5,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "ROAST",
+      "series": "SHELF NOTES",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "WHAT IF",
       "posts": 4,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "ONE-LINER",
+      "series": "MOOD",
+      "posts": 8,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "HOT TAKE",
       "posts": 7,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ROAST",
+      "posts": 6,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "RANDOM THOUGHT",
+      "posts": 6,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DEADPAN",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ONE-LINER",
+      "posts": 10,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DID YOU NOTICE",
+      "posts": 6,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -613,6 +613,195 @@
       "likes": 0,
       "comments": 0,
       "link": "https://www.instagram.com/p/DgldZcyGgv-/"
+    },
+    {
+      "id": "hour-of-the-star",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-12-06",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgmdYbljyFv/"
+    },
+    {
+      "id": "take-ratatouille",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-06",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgny_6NGoHM/"
+    },
+    {
+      "id": "mood-romanovs",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-06",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgoDS6ImAHu/"
+    },
+    {
+      "id": "notice-fight-club",
+      "series": "DID YOU NOTICE",
+      "format": "carousel",
+      "date": "2026-12-07",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgpI0iKD1JI/"
+    },
+    {
+      "id": "stoner",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-12-08",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgq-3obpYKg/"
+    },
+    {
+      "id": "roast-rose-titanic",
+      "series": "ROAST",
+      "format": "carousel",
+      "date": "2026-12-08",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgrSdq9F9M-/"
+    },
+    {
+      "id": "series-mad-men-carousel",
+      "series": "EPISODE STUDY",
+      "format": "carousel",
+      "date": "2026-12-08",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgr75EVGvxA/"
+    },
+    {
+      "id": "whatif-la-la-land",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-09",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgtPvzJGiIZ/"
+    },
+    {
+      "id": "mood-spinach",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-09",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgtjSbhiYbe/"
+    },
+    {
+      "id": "take-credits",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-09",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgumXJ9Dlha/"
+    },
+    {
+      "id": "thought-pitt-eating",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-12-10",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgwQNEvIXQJ/"
+    },
+    {
+      "id": "mood-fantastic-mr-fox",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-10",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dgwk-oNjsV5/"
+    },
+    {
+      "id": "mitch-hedberg-5",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-10",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgxdYmpD4Yf/"
+    },
+    {
+      "id": "having-a-coke-with-you",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-12-11",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgzGLjQGyXb/"
+    },
+    {
+      "id": "roast-michael-scott",
+      "series": "ROAST",
+      "format": "carousel",
+      "date": "2026-12-11",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DgzUntamLnP/"
+    },
+    {
+      "id": "series-succession-connors-wedding",
+      "series": "EPISODE STUDY",
+      "format": "carousel",
+      "date": "2026-12-11",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg0JKrejKSS/"
+    },
+    {
+      "id": "mood-lost-in-translation",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-12",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg1qjgYmn9l/"
+    },
+    {
+      "id": "mitch-hedberg-2",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-12",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg17Ot4jl5a/"
+    },
+    {
+      "id": "god-save-the-animals",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-12-12",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg2opXLDJ02/"
+    },
+    {
+      "id": "thought-andy",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-12-13",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg4GN8PGi18/"
+    },
+    {
+      "id": "steven-wright-2",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-13",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg4S-TuFJ2A/"
     }
   ]
 }
