@@ -1,39 +1,11 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "followers": 69,
   "note": "score = average likes + 3 x average comments. Series with fewer than 3 posts are too new to judge.",
   "series": [
     {
-      "series": "SHORT STORY",
-      "posts": 4,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "LINER NOTES",
-      "posts": 4,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "LOOK CLOSER",
-      "posts": 3,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "SCENE STUDY",
-      "posts": 2,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "ONE FRAME",
-      "posts": 2,
+      "series": "SHELF NOTES",
+      "posts": 6,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -46,35 +18,42 @@
       "score": 0
     },
     {
-      "series": "SHELF NOTES",
+      "series": "LINER NOTES",
       "posts": 5,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "WHAT IF",
-      "posts": 4,
+      "series": "LOOK CLOSER",
+      "posts": 3,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "MOOD",
-      "posts": 8,
+      "posts": 12,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "HOT TAKE",
-      "posts": 7,
+      "posts": 8,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "ROAST",
+      "series": "SHORT STORY",
+      "posts": 4,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DID YOU NOTICE",
       "posts": 6,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -82,7 +61,7 @@
     },
     {
       "series": "RANDOM THOUGHT",
-      "posts": 6,
+      "posts": 7,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -96,14 +75,35 @@
     },
     {
       "series": "ONE-LINER",
-      "posts": 10,
+      "posts": 14,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "DID YOU NOTICE",
+      "series": "WHAT IF",
       "posts": 6,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ONE FRAME",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "ROAST",
+      "posts": 6,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SCENE STUDY",
+      "posts": 5,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -802,6 +802,186 @@
       "likes": 0,
       "comments": 0,
       "link": "https://www.instagram.com/p/Dg4S-TuFJ2A/"
+    },
+    {
+      "id": "frame-roma",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-13",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg5FUDcjUys/"
+    },
+    {
+      "id": "mood-bookshelf",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-14",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg64pcXmjGX/"
+    },
+    {
+      "id": "paterson",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-14",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg7yK9Ilp72/"
+    },
+    {
+      "id": "just-another-diamond-day",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-12-15",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg92Qg9kl7B/"
+    },
+    {
+      "id": "mood-last-email",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-15",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg-Isq2l8ts/"
+    },
+    {
+      "id": "whatif-lotr-eagles",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-15",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg-3T4Mjcfy/"
+    },
+    {
+      "id": "jerry-seinfeld-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-16",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dg_9oQFjtS0/"
+    },
+    {
+      "id": "mood-moulin-rouge",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-16",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhAI_WoF6gg/"
+    },
+    {
+      "id": "frame-fury-road",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-16",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhAlfgyjnRP/"
+    },
+    {
+      "id": "thought-vinyl",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-12-16",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhBl31Dl78w/"
+    },
+    {
+      "id": "rodney-dangerfield-3",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-16",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhBypIDjY9A/"
+    },
+    {
+      "id": "whatif-breaking-bad",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-17",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhCnAvRoMmw/"
+    },
+    {
+      "id": "cleo-from-5-to-7",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-17",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhDz_yBjx6P/"
+    },
+    {
+      "id": "norm-macdonald-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-17",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhEJQYDG4q5/"
+    },
+    {
+      "id": "frame-grand-budapest",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-18",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhFHLRgnkMt/"
+    },
+    {
+      "id": "columbus",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-18",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhGWzFzIK01/"
+    },
+    {
+      "id": "anthony-jeselnik-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-18",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhGs0gsGhcL/"
+    },
+    {
+      "id": "letters-to-a-young-poet",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-12-19",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhHpbFcmspb/"
+    },
+    {
+      "id": "take-post-credits",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-19",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhI4IAtj0GD/"
+    },
+    {
+      "id": "mood-herring-net",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-19",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhJMFPXD7z0/"
     }
   ]
 }
