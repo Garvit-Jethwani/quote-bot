@@ -1,29 +1,8 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "followers": 69,
   "note": "score = average likes + 3 x average comments. Series with fewer than 3 posts are too new to judge.",
   "series": [
-    {
-      "series": "SHELF NOTES",
-      "posts": 6,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "EPISODE STUDY",
-      "posts": 5,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "LINER NOTES",
-      "posts": 5,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
     {
       "series": "LOOK CLOSER",
       "posts": 3,
@@ -32,35 +11,28 @@
       "score": 0
     },
     {
-      "series": "MOOD",
-      "posts": 12,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "HOT TAKE",
+      "series": "SCENE STUDY",
       "posts": 8,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "SHORT STORY",
-      "posts": 4,
+      "series": "ONE FRAME",
+      "posts": 8,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "DID YOU NOTICE",
+      "series": "ROAST",
       "posts": 6,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
-      "series": "RANDOM THOUGHT",
+      "series": "LINER NOTES",
       "posts": 7,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -75,35 +47,63 @@
     },
     {
       "series": "ONE-LINER",
-      "posts": 14,
+      "posts": 15,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "MOOD",
+      "posts": 18,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SHELF NOTES",
+      "posts": 7,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "EPISODE STUDY",
+      "posts": 5,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "HOT TAKE",
+      "posts": 9,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "SHORT STORY",
+      "posts": 4,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "RANDOM THOUGHT",
+      "posts": 8,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
     },
     {
       "series": "WHAT IF",
+      "posts": 9,
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "score": 0
+    },
+    {
+      "series": "DID YOU NOTICE",
       "posts": 6,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "ONE FRAME",
-      "posts": 5,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "ROAST",
-      "posts": 6,
-      "avg_likes": 0,
-      "avg_comments": 0,
-      "score": 0
-    },
-    {
-      "series": "SCENE STUDY",
-      "posts": 5,
       "avg_likes": 0,
       "avg_comments": 0,
       "score": 0
@@ -982,6 +982,195 @@
       "likes": 0,
       "comments": 0,
       "link": "https://www.instagram.com/p/DhJMFPXD7z0/"
+    },
+    {
+      "id": "whatif-friends-break",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-20",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhKOk9sjUas/"
+    },
+    {
+      "id": "thought-shrek",
+      "series": "RANDOM THOUGHT",
+      "format": "single",
+      "date": "2026-12-20",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhLdwmeDf1L/"
+    },
+    {
+      "id": "mood-cheese",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-20",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhLyXr5I7Kw/"
+    },
+    {
+      "id": "whatif-jurassic-park",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-21",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhM6PFiF3SJ/"
+    },
+    {
+      "id": "book-of-disquiet",
+      "series": "SHELF NOTES",
+      "format": "carousel",
+      "date": "2026-12-21",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhOdtsgmmNi/"
+    },
+    {
+      "id": "mood-perfect-days",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-21",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhOsYn2DwgG/"
+    },
+    {
+      "id": "take-godfather-2",
+      "series": "HOT TAKE",
+      "format": "single",
+      "date": "2026-12-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhPhO22DO5f/"
+    },
+    {
+      "id": "before-sunrise",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhQ2gG3DDhb/"
+    },
+    {
+      "id": "mood-the-bedroom",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-22",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhRHnE5CSC8/"
+    },
+    {
+      "id": "bury-me-at-makeout-creek",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-12-23",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhSDsAgDmbe/"
+    },
+    {
+      "id": "whatif-ned-stark",
+      "series": "WHAT IF",
+      "format": "carousel",
+      "date": "2026-12-23",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhTY9UTCWVS/"
+    },
+    {
+      "id": "mood-floor",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-23",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhTqiVaDV4Q/"
+    },
+    {
+      "id": "frame-stalker",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhUpy_ijoVG/"
+    },
+    {
+      "id": "aftersun",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhV9UOuiVTN/"
+    },
+    {
+      "id": "george-carlin-1",
+      "series": "ONE-LINER",
+      "format": "single",
+      "date": "2026-12-24",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhWPmjajb_a/"
+    },
+    {
+      "id": "frame-days-of-heaven",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhXQdCAoBCQ/"
+    },
+    {
+      "id": "the-fall",
+      "series": "SCENE STUDY",
+      "format": "carousel",
+      "date": "2026-12-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhYgscdGivZ/"
+    },
+    {
+      "id": "mood-kebab-shop",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-25",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhY0WT2Gqpo/"
+    },
+    {
+      "id": "frame-barry-lyndon",
+      "series": "ONE FRAME",
+      "format": "single",
+      "date": "2026-12-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhZyXibpJDS/"
+    },
+    {
+      "id": "colour-green",
+      "series": "LINER NOTES",
+      "format": "carousel",
+      "date": "2026-12-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/Dha8q9rjp3B/"
+    },
+    {
+      "id": "mood-la-grande-jatte",
+      "series": "MOOD",
+      "format": "single",
+      "date": "2026-12-26",
+      "likes": 0,
+      "comments": 0,
+      "link": "https://www.instagram.com/p/DhbRkIlgS0Y/"
     }
   ]
 }
